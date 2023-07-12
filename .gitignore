@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++ artifacts
+*.o
+*.exe
+*.layout
+Makefile.win
+
+# Output files
+results.txt
+
+# Sensitive Data / Input Files
+textfiles/
+*.zip
+word.txt
